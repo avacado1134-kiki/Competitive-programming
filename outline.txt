@@ -1,0 +1,20 @@
+C++ basic
+Time complexity
+pre Computation Technique(Hashing,prefix sum)
+Recursion
+Bit Operations
+Modular Arithmetic
+Bimary Exponentiation,Inverse Modulo
+GCD
+Sieve of Primes
+STL(Vectors,set,maps,multisets,stack,queues)
+STL Algorithms
+Comparator
+Binary SEARCH And Predicate Function
+Intro to Graphs
+BFS
+DFS
+Djikstra
+DSU
+MST
+Dynamic Programming
