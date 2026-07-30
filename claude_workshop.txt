@@ -1,0 +1,25 @@
+PROMPT ENGINEERING->Giving instructions to AI
+CONTEXT ENGINEERING->Giving AI everything a smart human would Need to do the Job.
+
+                    5 Layers of CONTEXT (why AI dont get us?)
+1> Identity Context
+2>World Context
+3>Task Context
+4>Example Context-->Good 
+                 -->Bad
+5>Contraint Context
+
+Multi -->It allows you to compare multiple AI modes parallely
+
+                            DEEP RESEARCH in perplexity and claude
+                            Social RESEARCH using AI
+Grok
+Data rich-presentation design
+Numerous AI for excel on claude
+NotebookLM
+Created a podcast or a lecture too by--> Navigating AI
+                                     -->Demistyfying AI
+Stich AI
+Google AI studio
+Indeed account on claude by connector
+Ai jobs search being done using our resume
